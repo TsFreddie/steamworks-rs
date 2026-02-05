@@ -180,7 +180,7 @@ impl From<sys::SteamRelayNetworkStatus_t> for RelayNetworkStatus {
 #[derive(Debug)]
 /// The relay network status callback.
 pub struct RelayNetworkStatusCallback {
-    status: RelayNetworkStatus,
+    pub status: RelayNetworkStatus,
 }
 
 impl_callback!(cb: SteamRelayNetworkStatus_t => RelayNetworkStatusCallback {
